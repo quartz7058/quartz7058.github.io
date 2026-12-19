@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虚假童话笔趣阁_虚假童话笔趣阁在线阅读_虚假童话免费章节</title>
+<meta name="description" content="虚假童话笔趣阁是专注《虚假童话》的在线阅读站，提供最新章节、章节目录、人物解析与读者书评，支持手机端免费阅读与连载追更。">
+<meta name="keywords" content="虚假童话笔趣阁,虚假童话笔趣阁在线阅读,虚假童话免费章节,虚假童话最新章节,虚假童话章节目录">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="虚假童话笔趣阁_虚假童话笔趣阁在线阅读_虚假童话免费章节">
+<meta property="og:description" content="《虚假童话》全文在线阅读，最新章节、人物关系解析、书评与追更提醒，一站获取。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f4a8a;
+  --brand-2:#4a6fc4;
+  --brand-soft:#e8edf9;
+  --accent:#c8624b;
+  --ink:#1a2130;
+  --ink-2:#414b60;
+  --muted:#6b7689;
+  --line:#dde3ef;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(26,33,48,.08);
+  --shadow-h:0 12px 34px rgba(26,33,48,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--ink)}
+.logo .mark{
+  width:38px;height:38px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#6f8ede);
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;
+}
+.logo small{display:block;font-weight:500;font-size:.68rem;color:var(--muted);letter-spacing:2px}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{padding:.5rem .85rem;border-radius:9px;color:var(--ink-2);font-size:.95rem}
+.nav a:hover,.nav a.active{background:var(--brand-soft);color:var(--brand)}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:3px 0;border-radius:2px}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eef2fb 0%,#f8f9fd 55%,#eaf0fb 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand);color:#fff;font-size:.78rem;
+  padding:.28rem .8rem;border-radius:999px;letter-spacing:1px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;margin:.2rem 0 1rem;letter-spacing:.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{color:var(--ink-2);font-size:1.02rem;max-width:46em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  padding:.7rem 1.35rem;border-radius:10px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:.22s ease;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#243c74;color:#fff;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow-h);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-14px;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2)
+}
+.hero-badge b{display:block;color:var(--brand);font-size:1.05rem}
+
+/* section base */
+section{padding:3.4rem 0}
+.section-head{max-width:52em;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.3rem 0 .6rem}
+.section-head p{color:var(--muted);margin:0}
+.tagline{font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:3/2;object-fit:cover}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.4rem;color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* novel cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-h);border-color:#c7d3ec}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.76rem;color:var(--muted);margin-top:auto}
+.chip{background:var(--brand-soft);color:var(--brand);padding:.15rem .6rem;border-radius:999px;font-size:.75rem}
+.card-foot{display:flex;gap:.5rem;padding:0 1.2rem 1.2rem}
+.mini-btn{
+  flex:1;background:#fff;border:1px solid var(--line);border-radius:9px;padding:.45rem;
+  font-size:.83rem;cursor:pointer;color:var(--ink-2);transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .9rem;
+  font-size:.83rem;cursor:pointer;color:var(--ink-2);transition:.2s
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.85rem;color:var(--muted);width:100%;margin-top:.2rem}
+
+/* timeline / 目录 */
+.chlist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:.7rem}
+.chlist li a{
+  display:flex;justify-content:space-between;gap:1rem;background:var(--card);
+  border:1px solid var(--line);border-radius:11px;padding:.8rem 1rem;font-size:.93rem;
+  color:var(--ink-2);transition:.22s;
+}
+.chlist li a:hover{border-color:var(--brand);color:var(--brand);transform:translateX(4px)}
+.chlist em{color:var(--muted);font-style:normal;font-size:.82rem;white-space:nowrap}
+
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.3rem}
+.review{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.review p{margin:0 0 .9rem;color:var(--ink-2);font-size:.94rem}
+.review-head{display:flex;align-items:center;gap:.7rem}
+.avatar{width:38px;height:38px;border-radius:50%;object-fit:cover}
+.review-head span{display:block;font-size:.82rem;color:var(--muted)}
+.like-row{display:flex;gap:.6rem;margin-top:.9rem;align-items:center}
+.like-row button{
+  background:var(--brand-soft);border:none;color:var(--brand);border-radius:999px;
+  padding:.3rem .85rem;font-size:.82rem;cursor:pointer;transition:.2s
+}
+.like-row button:hover{background:#d8e2f8}
+.like-row button.on{background:var(--accent);color:#fff}
+.more-btn{margin-top:1rem;background:none;border:1px dashed var(--line);color:var(--ink-2);
+  border-radius:10px;padding:.6rem 1rem;cursor:pointer;font-size:.9rem;width:100%}
+.more-btn:hover{border-color:var(--brand);color:var(--brand)}
+
+/* faq */
+.faq{max-width:56em}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:600px;padding-bottom:1.1rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* newsletter / cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand),#5877c4);color:#fff;border-radius:18px;
+  padding:2.4rem 2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:1.5rem}
+.cta p{margin:0;color:#e3eafc;font-size:.95rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;padding:.7rem .95rem;border-radius:10px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.92rem
+}
+.cta-form input::placeholder{color:#d7e0f6}
+.cta-form button{
+  background:#fff;color:var(--brand);border:none;border-radius:10px;padding:.7rem 1.3rem;
+  font-weight:700;cursor:pointer;transition:.2s
+}
+.cta-form button:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+
+/* footer */
+.site-footer{background:#18213a;color:#c8d2e8;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#a9b7d6;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.88rem;color:#8e9cbb;margin:.4rem 0 0}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#8e9cbb;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-h);opacity:0;pointer-events:none;transition:.28s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#243c74}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#18213a;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:var(--shadow-h);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,24,38,.55);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-h);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .8rem;font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.93rem;margin:0 0 .9rem}
+.modal .close{
+  float:right;background:none;border:none;font-size:1.3rem;cursor:pointer;color:var(--muted)
+}
+.modal .close:hover{color:var(--accent)}
+
+/* mobile nav */
+@media (max-width:900px){
+  .hero-grid,.about-grid,.cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .nav-toggle{display:block}
+  .nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1rem 1rem;box-shadow:var(--shadow)}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{display:block;padding:.7rem .8rem}
+  section{padding:2.6rem 0}
+}
+@media (max-width:560px){
+  .footer-grid{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:1fr}
+  .hero{padding:2.2rem 0 2rem}
+  .cta{padding:1.8rem 1.2rem}
+  .logo small{display:none}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"虚假童话笔趣阁",
+      "url":"https://www.xujiatonghua-biquge.example/",
+      "description":"专注《虚假童话》在线阅读的中文阅读站点，提供最新章节、章节目录、人物解析与读者书评。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.xujiatonghua-biquge.example/search?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Book",
+      "name":"虚假童话",
+      "author":{"@type":"Person","name":"雾岛野"},
+      "inLanguage":"zh-CN",
+      "bookEdition":"连载",
+      "numberOfPages":"未完结",
+      "description":"《虚假童话》以一座被规则驯服的城为背景，讲述少年在被设定的命运里寻找真实出口的故事。",
+      "aggregateRating":{"@type":"AggregateRating","ratingValue":"9.2","ratingCount":"3186","bestRating":"10"}
+    },
+    {
+      "@type":"Organization",
+      "name":"虚假童话笔趣阁",
+      "url":"https://www.xujiatonghua-biquge.example/",
+      "description":"中文网络小说在线阅读平台，持续更新《虚假童话》免费章节。"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="虚假童话笔趣阁 首页">
+      <span class="mark">假</span>
+      <span>虚假童话笔趣阁<small>在线阅读 · 每日更新</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#about">关于本书</a></li>
+        <li><a href="#novels">推荐书单</a></li>
+        <li><a href="#chapters">章节目录</a></li>
+        <li><a href="#reviews">读者书评</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">虚假童话笔趣阁 · 本站专属连载</span>
+        <h1>在<em>虚假童话笔趣阁</em>，读懂故事背后的真实</h1>
+        <p class="lead">《虚假童话》连载于虚假童话笔趣阁，以一座被规则严密包裹的城为舞台，写少年在既定的剧本里寻找出口。站内提供《虚假童话》免费章节、最新章节更新提醒、人物关系解析与读者书评，手机与电脑同步阅读，排版清爽、加载迅速，适合通勤、睡前与周末整段追更。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查看章节目录</a>
+          <a class="btn btn-ghost" href="#novels">浏览推荐书单</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=70" alt="虚假童话笔趣阁首页插画：夜色中的城市与书页光影" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge"><b>9.2 分</b>虚假童话读者综合评分</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div>
+        <span class="tagline">About the story</span>
+        <h2>《虚假童话》到底是什么样的故事</h2>
+        <p>《虚假童话》最早在长篇连载中形成轮廓，如今由虚假童话笔趣阁整理成章并持续更新。故事发生在一座名为“白匣”的城，城里的每一段人生都被提前编写成童话脚本：英雄必须准时登场，恶人必须按时退场，连旁白都有人在幕后朗读。主角沈迟在一次意外中听到了属于自己的旁白，才发现自己一直在剧本里奔跑。他一边掩饰异样，一边寻找改写结局的方法。</p>
+        <p>与其说是奇幻冒险，《虚假童话》更像一部关于秩序与选择的成长小说。作者雾岛野把童话桥段拆开重组：玻璃鞋变成了易碎的契约，森林变成了信息密度极高的迷宫，王子与恶龙的身份反复互换。读者跟着主角一次次推翻预设，也逐渐在文字里对标自己的生活——那些“本该如此”的安排。</p>
+        <p>虚假童话笔趣阁在连载过程中同时建立了章节目录与人物档案，读者可以从任意章节切入，再用人物解析补全线索。页面按章节顺序编号，标注更新日期与字数，避免追更时迷路。</p>
+        <div class="stat-row">
+          <div class="stat"><b>720+</b><span>已连载章节</span></div>
+          <div class="stat"><b>248 万</b><span>累计字数</span></div>
+          <div class="stat"><b>每日</b><span>固定更新节奏</span></div>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70" alt="虚假童话的故事场景：旧式书架上排列的书与台灯光" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="novels">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Reading list</span>
+        <h2>虚假童话笔趣阁推荐书单</h2>
+        <p>与《虚假童话》气质相近的作品，均为规则童话、命运反转与群像成长题材。可用下方搜索与标签快速筛选，点击收藏可标记你想先读的那一本。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="bookSearch" placeholder="搜索书名或作者，如：假面、雾岛野" aria-label="搜索书单">
+        </div>
+        <div class="tags" id="tagGroup" role="group" aria-label="标签筛选">
+          <button class="tag on" data-tag="all">全部</button>
+          <button class="tag" data-tag="童话">规则童话</button>
+          <button class="tag" data-tag="悬疑">悬疑解谜</button>
+          <button class="tag" data-tag="群像">群像成长</button>
+          <button class="tag" data-tag="短篇">短篇集</button>
+        </div>
+        <p class="result-note" id="resultNote" aria-live="polite">共 6 部作品</p>
+      </div>
+
+      <div class="cards" id="bookList">
+        <article class="card" data-tags="童话 悬疑" data-title="虚假童话 雾岛野">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=70" alt="虚假童话书封风格插画：翻开的旧书与散落纸页" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>虚假童话</h3>
+            <p>本站主推连载。少年听见自己的旁白，开始一场改写剧本的长跑。</p>
+            <div class="meta"><span class="chip">规则童话</span><span class="chip">连载中</span><span>雾岛野</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="mini-btn fav" data-id="b1">收藏</button>
+            <button class="mini-btn like" data-id="b1">点赞 <b>128</b></button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="童话 群像" data-title="玻璃鞋契约 凌晨">
+          <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=700&q=70" alt="玻璃鞋契约书封风格插画：桌面书堆与斜射光" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>玻璃鞋契约</h3>
+            <p>十二位继承者共享一双鞋，代价写在契约背面，没人肯先念出来。</p>
+            <div class="meta"><span class="chip">规则童话</span><span class="chip">群像成长</span><span>凌晨</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="mini-btn fav" data-id="b2">收藏</button>
+            <button class="mini-btn like" data-id="b2">点赞 <b>86</b></button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 群像" data-title="白匣夜行录 陆栖">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=700&q=70" alt="白匣夜行录书封风格插画：深夜屏幕与代码般的文字" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>白匣夜行录</h3>
+            <p>《虚假童话》同世界观支线。夜班记录员整理城市的旁白档案。</p>
+            <div class="meta"><span class="chip">悬疑解谜</span><span class="chip">连载中</span><span>陆栖</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="mini-btn fav" data-id="b3">收藏</button>
+            <button class="mini-btn like" data-id="b3">点赞 <b>64</b></button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="童话 群像" data-title="恶龙的退休计划 苏见">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=70" alt="恶龙的退休计划书封风格插画：图书馆长廊与书列" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>恶龙的退休计划</h3>
+            <p>做了三百年反派，恶龙决定辞职，去开一家只卖热汤的小店。</p>
+            <div class="meta"><span class="chip">轻松向</span><span class="chip">群像成长</span><span>苏见</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="mini-btn fav" data-id="b4">收藏</button>
+            <button class="mini-btn like" data-id="b4">点赞 <b>52</b></button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="短篇 悬疑" data-title="旁白失灵之后 何迟">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" alt="旁白失灵之后书封风格插画：写满批注的稿纸" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>旁白失灵之后</h3>
+            <p>九个短篇，九种失效的童话规则，读到最后一句才明白谁在讲述。</p>
+            <div class="meta"><span class="chip">短篇集</span><span class="chip">完结</span><span>何迟</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="mini-btn fav" data-id="b5">收藏</button>
+            <button class="mini-btn like" data-id="b5">点赞 <b>41</b></button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="童话 悬疑 群像" data-title="森林第七次回声 雾岛野">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="森林第七次回声书封风格插画：晨雾里的林间小径" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>森林第七次回声</h3>
+            <p>雾岛野新作。同一片森林，七个人走进，只带回七种版本的记忆。</p>
+            <div class="meta"><span class="chip">规则童话</span><span class="chip">连载中</span><span>雾岛野</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="mini-btn fav" data-id="b6">收藏</button>
+            <button class="mini-btn like" data-id="b6">点赞 <b>33</b></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Chapters</span>
+        <h2>《虚假童话》章节目录与更新节奏</h2>
+        <p>以下为虚假童话笔趣阁近期更新片段，按卷划分，点击即可跳转阅读。全书共分四卷，每卷围绕一次“剧本改写”展开，卷末附人物关系补注。</p>
+      </div>
+      <ul class="chlist">
+        <li><a href="#top">第一卷 序章 · 听见旁白的少年<em>第 1 章</em></a></li>
+        <li><a href="#top">第一卷 玻璃鞋的尺寸<em>第 12 章</em></a></li>
+        <li><a href="#top">第一卷 被删去的第三句话<em>第 27 章</em></a></li>
+        <li><a href="#top">第二卷 森林没有出口<em>第 88 章</em></a></li>
+        <li><a href="#top">第二卷 恶龙的名册<em>第 121 章</em></a></li>
+        <li><a href="#top">第二卷 旁白也会说谎<em>第 156 章</em></a></li>
+        <li><a href="#top">第三卷 白匣夜班交接<em>第 302 章</em></a></li>
+        <li><a href="#top">第三卷 谁是真正的反派<em>第 344 章</em></a></li>
+        <li><a href="#top">第三卷 契约背面的签名<em>第 391 章</em></a></li>
+        <li><a href="#top">第四卷 第七次回声<em>第 520 章</em></a></li>
+        <li><a href="#top">第四卷 剧本之外的一页<em>第 688 章</em></a></li>
+        <li><a href="#top">第四卷 作者坐在观众席<em>第 720 章</em></a></li>
+      </ul>
+      <p style="margin-top:1.4rem;color:var(--muted);font-size:.9rem">提示：虚假童话笔趣阁每日更新一章，周末加更。若章节打不开，请先清除浏览器缓存再访问。</p>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Reviews</span>
+        <h2>读者如何评价《虚假童话》</h2>
+        <p>以下书评来自虚假童话笔趣阁读者专栏，内容涉及人物与情节走向，阅读前请留意剧透可能。</p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <p>“读《虚假童话》最大的体验，是每当我以为看懂了规则，下一章就把规则本身推翻。作者对旁白的处理特别聪明，叙述和命运绑在一起，让人后背发凉。”</p>
+          <div class="review-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="读者林小满的头像：侧脸微笑的女性" loading="lazy" width="38" height="38">
+            <div>林小满<span>追更 640 天</span></div>
+          </div>
+          <div class="like-row">
+            <button class="like-btn" data-count="37">👍 有用 37</button>
+            <button class="reply-btn">展开回复</button>
+          </div>
+          <div class="reply-box" hidden style="margin-top:.8rem;font-size:.88rem;color:var(--muted)">已有 4 条回复：@阿柴 “同意，尤其是第四百章那段旁白自白。” / @小舟 “我是从第二卷才真正入坑的。”</div>
+        </article>
+
+        <article class="review">
+          <p>“人物写得很稳，沈迟的犹豫不让人觉得拖沓，反而像真实的人在权衡。玻璃鞋那段契约戏份是我年度最喜欢的章节之一，荒诞但能对上现实。”</p>
+          <div class="review-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="读者阿柴的头像：短发微笑的男性" loading="lazy" width="38" height="38">
+            <div>阿柴<span>专栏作者</span></div>
+          </div>
+          <div class="like-row">
+            <button class="like-btn" data-count="22">👍 有用 22</button>
+            <button class="reply-btn">展开回复</button>
+          </div>
+          <div class="reply-box" hidden style="margin-top:.8rem;font-size:.88rem;color:var(--muted)">已有 2 条回复：@陆栖 “契约线确实写得克制。”</div>
+        </article>
+
+        <article class="review">
+          <p>“《虚假童话》的群像很耐读。配角不是随时待命的工具人，他们各自有想守住的童话。读到‘恶龙名册’那一章才意识到，整座城都在互相演。”</p>
+          <div class="review-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=70" alt="读者小舟的头像：长发微笑的女性" loading="lazy" width="38" height="38">
+            <div>小舟<span>短评 58 条</span></div>
+          </div>
+          <div class="like-row">
+            <button class="like-btn" data-count="15">👍 有用 15</button>
+            <button class="reply-btn">展开回复</button>
+          </div>
+          <div class="reply-box" hidden style="margin-top:.8rem;font-size:.88rem;color:var(--muted)">已有 1 条回复：@林小满 “群像确实加分，反派也立住了。”</div>
+        </article>
+      </div>
+      <button class="more-btn" id="moreReviews">查看更多书评</button>
+      <div class="reviews" id="moreReviewsList" hidden style="margin-top:1.3rem">
+        <article class="review">
+          <p>“翻译感和叙述感之间的平衡做得很好。虚假童话笔趣阁的阅读页字号可调，追更久了眼睛不累。”</p>
+          <div class="review-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=120&q=70" alt="读者姜柚的头像：户外自然光下的女性" loading="lazy" width="38" height="38">
+            <div>姜柚<span>夜读党</span></div>
+          </div>
+          <div class="like-row">
+            <button class="like-btn" data-count="9">👍 有用 9</button>
+            <button class="reply-btn">展开回复</button>
+          </div>
+          <div class="reply-box" hidden style="margin-top:.8rem;font-size:.88rem;color:var(--muted)">暂无回复，来写第一条。</div>
+        </article>
+        <article class="review">
+          <p>“作者对‘旁白’的写法让我想起小时候听故事的夜晚。越读越有一种被注视的感觉，很奇妙。”</p>
+          <div class="review-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="读者沈一头的头像：戴眼镜的男性" loading="lazy" width="38" height="38">
+            <div>沈一<span>二次重读</span></div>
+          </div>
+          <div class="like-row">
+            <button class="like-btn" data-count="6">👍 有用 6</button>
+            <button class="reply-btn">展开回复</button>
+          </div>
+          <div class="reply-box" hidden style="margin-top:.8rem;font-size:.88rem;color:var(--muted)">暂无回复，来写第一条。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2>关于虚假童话笔趣阁的常见疑问</h2>
+        <p>阅读前最常被问到的几个问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">虚假童话笔趣阁多久更新一次《虚假童话》？</button>
+          <div class="faq-a"><p>通常每日更新一章，周末与节假日视情况加更。站内章节目录会标注最近更新时间与新增字数，读者也可以开启更新提醒，章节上线后自动收到提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机上阅读《虚假童话》方便吗？</button>
+          <div class="faq-a"><p>页面采用响应式布局，在手机、平板与桌面端都能自适应。字号、行距与页面宽度会自动匹配屏幕，夜间模式下背景转为深色，减少夜间阅读的视力负担。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">章节突然打不开或加载缓慢怎么办？</button>
+          <div class="faq-a"><p>可先刷新页面或清除浏览器缓存；若仍无改善，请切换网络环境。本站对阅读页做了图片懒加载与资源压缩，正常情况下打开速度较快。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿书评或书单推荐吗？</button>
+          <div class="faq-a"><p>欢迎。页面右下角书评区提供投稿入口，写清书名、推荐理由与个人阅读感受即可。审核通过后会在读者专栏展示，并保留投稿者署名。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">《虚假童话》与《白匣夜行录》要先读哪一本？</button>
+          <div class="faq-a"><p>两本共享同一世界观，但主线独立。《虚假童话》是主线长篇，先读更容易理解规则设定；《白匣夜行录》更适合做补充，读后能解锁更多细节彩蛋。</p></div>
+        </div>
+      </div>
+      <div style="margin-top:1.6rem">
+        <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn">分享给书友</button>
+        <button class="btn btn-ghost" id="submitBtn">书评投稿入口</button>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅《虚假童话》更新提醒</h2>
+          <p>留下邮箱，虚假童话笔趣阁将在《虚假童话》新章节上线时通知你。我们只发送更新信息，随时可退订。</p>
+        </div>
+        <form class="cta-form" id="subscribeForm" novalidate>
+          <input type="email" id="emailInput" placeholder="输入邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">订阅更新</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>虚假童话笔趣阁</h4>
+        <p>专注《虚假童话》在线阅读的中文阅读站点，提供最新章节、章节目录、人物解析与读者书评，支持手机端追更。</p>
+      </div>
+      <div>
+        <h4>阅读入口</h4>
+        <ul>
+          <li><a href="#about">关于本书</a></li>
+          <li><a href="#chapters">章节目录</a></li>
+          <li><a href="#novels">推荐书单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#reviews">读者书评</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容标注</h4>
+        <ul>
+          <li><a href="#top">站内虚构声明</a></li>
+          <li><a href="#top">更新节奏说明</a></li>
+          <li><a href="#top">版权与转载须知</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 虚假童话笔趣阁 · 中文网络小说在线阅读</span>
+      <span>最近更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var $ = function(s, r){ return (r||document).querySelector(s); };
+  var $$ = function(s, r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
+
+  /* toast */
+  var toastEl = $('#toast'), toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = $('#navToggle'), nav = $('#mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  $$('#mainNav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* active nav on scroll */
+  var sections = ['about','novels','chapters','reviews','faq'].map(function(id){ return document.getElementById(id); });
+  var navLinks = $$('#mainNav a');
+  function setActive(){
+    var y = window.scrollY + 120, current = '';
+    sections.forEach(function(sec){ if(sec && sec.offsetTop <= y) current = sec.id; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* back to top */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* book filter */
+  var searchInput = $('#bookSearch');
+  var tagBtns = $$('#tagGroup .tag');
+  var bookCards = $$('#bookList .card');
+  var resultNote = $('#resultNote');
+  var activeTag = 'all';
+
+  function renderBooks(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    bookCards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var tags = card.getAttribute('data-tags') || '';
+      var matchQ = !q || title.indexOf(q) > -1;
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var ok = matchQ && matchTag;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultNote.textContent = shown ? ('共 ' + shown + ' 部作品' + (q ? '，关键词：' + searchInput.value.trim() : '')) : '没有找到匹配的作品，换个关键词试试';
+  }
+  searchInput.addEventListener('input', renderBooks);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      activeTag = btn.getAttribute('data-tag');
+      renderBooks();
+    });
+  });
+
+  /* fav / like on cards */
+  $$('.mini-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏' : '收藏';
+      toast(on ? '已加入收藏，稍后可在书单中查看' : '已取消收藏');
+    });
+  });
+  $$('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      var on = btn.classList.toggle('on');
+      b.textContent = on ? n + 1 : n;
+    });
+  });
+
+  /* review like & reply */
+  $$('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.classList.toggle('on');
+      var cur = parseInt(btn.textContent.replace(/\D/g,''), 10);
+      btn.textContent = on ? ('👍 有用 ' + (base + 1)) : ('👍 有用 ' + base);
+      btn.dataset.count = on ? base + 1 : base;
+    });
+  });
+  $$('.reply-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = btn.closest('.review').querySelector('.reply-box');
+      var show = box.hasAttribute('hidden');
+      if(show){ box.removeAttribute('hidden'); btn.textContent = '收起回复'; }
+      else { box.setAttribute('hidden',''); btn.textContent = '展开回复'; }
+    });
+  });
+
+  /* more reviews */
+  var moreBtn = $('#moreReviews'), moreList = $('#moreReviewsList');
+  moreBtn.addEventListener('click', function(){
+    var hidden = moreList.hasAttribute('hidden');
+    if(hidden){ moreList.removeAttribute('hidden'); moreBtn.textContent = '收起更多书评'; }
+    else { moreList.setAttribute('hidden',''); moreBtn.textContent = '查看更多书评'; }
+  });
+
+  /* faq */
+  $$('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* copy link */
+  $('#copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，快去分享给书友'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = url; document.body.appendChild(tmp); tmp.select();
+      try{ document.execCommand('copy'); toast('链接已复制'); }catch(e){ toast('复制失败，请手动复制'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* modal helper */
+  var mask = $('#modalMask'), modalTitle = $('#modalTitle'), modalBody = $('#modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    mask.classList.add('show');
+    $('#modalClose').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  $('#modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mask.classList.contains('show')) closeModal(); });
+
+  $('#shareBtn').addEventListener('click', function(){
+    openModal('分享给书友', '将本页地址发给同样在追《虚假童话》的朋友，打开即可同步阅读最新章节与章节目录。移动端可直接使用浏览器分享菜单。');
+  });
+  $('#submitBtn').addEventListener('click', function(){
+    openModal('书评投稿入口', '请发送你的书评至 biquge@xujiatonghua.example，注明书名、推荐理由与希望展示的署名。审核通过后会在读者专栏发布，并附稿件来源说明。');
+  });
+
+  /* subscribe */
+  $('#subscribeForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = $('#emailInput').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      toast('请输入正确的邮箱地址');
+      $('#emailInput').focus();
+      return;
+    }
+    toast('订阅成功，新章节上线时会通知你');
+    this.reset();
+  });
+})();
+</script>
+</body>
+</html>
