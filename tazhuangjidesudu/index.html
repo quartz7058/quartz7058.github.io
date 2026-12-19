@@ -1,0 +1,1061 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>他撞击的速度越来越快_撞击节奏与冲击力解析_高速撞击现象观察</title>
+<meta name="description" content="他撞击的速度越来越快：从节奏加快到冲击力升级，解析高速撞击现象背后的规律、观察方法与数据记录，呈现速度递增的现场细节。">
+<meta name="keywords" content="他撞击的速度越来越快,撞击速度,撞击节奏,冲击力,高速撞击,速度递增">
+<meta name="author" content="他撞击的速度越来越快">
+<meta property="og:title" content="他撞击的速度越来越快_撞击节奏与冲击力解析_高速撞击现象观察">
+<meta property="og:description" content="他撞击的速度越来越快：解析撞击节奏、冲击力与速度递增现象的观察记录与方法。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#12324a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#0e3a53;
+  --primary-2:#14607f;
+  --accent:#e0812b;
+  --accent-2:#f0a94d;
+  --ink:#132029;
+  --muted:#54646f;
+  --line:#d8e2e8;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(14,58,83,.10);
+  --shadow-lg:0 14px 40px rgba(14,58,83,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-2);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+.container{width:min(1120px,92vw);margin-inline:auto;}
+.section{padding:clamp(2.2rem,5vw,4.5rem) 0;}
+.section-head{margin-bottom:1.6rem;}
+.section-head h2{font-size:clamp(1.45rem,3vw,2.1rem);color:var(--primary);}
+.section-head p{color:var(--muted);max-width:70ch;margin:0;}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:.4rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:clamp(1.05rem,2.4vw,1.3rem);font-weight:800;color:var(--primary);
+  letter-spacing:.02em;display:flex;align-items:center;gap:.5rem;text-decoration:none;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav{margin-left:auto;}
+.nav-toggle{
+  display:none;background:var(--primary);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav-list{display:flex;list-style:none;gap:.2rem;margin:0;padding:0;align-items:center;}
+.nav-list a{
+  display:block;padding:.45rem .7rem;border-radius:8px;color:var(--ink);
+  font-size:.95rem;font-weight:600;text-decoration:none;transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:#e8f1f6;color:var(--primary-2);text-decoration:none;}
+.nav-cta{background:var(--accent);color:#fff!important;box-shadow:0 4px 12px rgba(224,129,43,.3);}
+.nav-cta:hover{background:#c96f1f!important;color:#fff!important;}
+
+/* Hero */
+.hero{
+  position:relative;color:#eaf3f8;
+  background:
+    linear-gradient(120deg,rgba(8,32,46,.90),rgba(14,58,83,.72)),
+    url("https://images.unsplash.com/photo-1517637382994-f02da38c6728?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(3rem,8vw,6rem) 0;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(115deg,rgba(255,255,255,.04) 0 12px,transparent 12px 40px);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;max-width:74ch;}
+.hero h1{
+  font-size:clamp(1.8rem,5vw,3.1rem);color:#fff;margin-bottom:.6em;
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent-2);}
+.hero p{font-size:clamp(1rem,2vw,1.12rem);color:#d3e4ee;max-width:62ch;}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 1.8rem;padding:0;list-style:none;}
+.hero-badges li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .8rem;border-radius:999px;font-size:.86rem;color:#fff;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;border:0;
+  padding:.8rem 1.4rem;border-radius:10px;font-size:.98rem;font-weight:700;
+  transition:transform .18s,box-shadow .18s,background .18s;
+  text-decoration:none;font-family:inherit;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,129,43,.35);}
+.btn-primary:hover{background:#c96f1f;}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);}
+.btn-outline{background:#fff;color:var(--primary);border:1px solid var(--line);}
+.btn-outline:hover{background:#eaf2f7;}
+
+/* Ticker */
+.ticker{
+  background:var(--primary);color:#cfe3ee;font-size:.88rem;
+  overflow:hidden;white-space:nowrap;border-top:1px solid rgba(255,255,255,.08);
+}
+.ticker-track{display:inline-flex;gap:3rem;padding:.6rem 0;animation:slide 26s linear infinite;}
+.ticker-track span{display:inline-flex;align-items:center;gap:.5rem;}
+.ticker-track span::before{content:"◆";color:var(--accent);font-size:.6rem;}
+@keyframes slide{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+@media (prefers-reduced-motion:reduce){.ticker-track{animation:none;}}
+
+/* Grid & cards */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#b9d2df;}
+.card h3{font-size:1.12rem;color:var(--primary);margin-bottom:.5rem;}
+.card p{margin:0;color:var(--muted);font-size:.95rem;}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--accent);
+  background:#fdf1e3;border-radius:6px;padding:.15rem .55rem;margin-bottom:.7rem;
+}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;}
+.stat{
+  background:linear-gradient(160deg,#fff,#eef5f9);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.6rem,4vw,2.2rem);color:var(--primary-2);line-height:1.15;}
+.stat span{font-size:.88rem;color:var(--muted);}
+
+/* Article blocks */
+.article-grid{display:grid;grid-template-columns:1fr;gap:1.2rem;}
+.feature{
+  display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:1.4rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.feature-media{min-height:200px;}
+.feature-media img{width:100%;height:100%;object-fit:cover;min-height:220px;}
+.feature-body{padding:1.4rem;display:flex;flex-direction:column;}
+.feature-body h3{color:var(--primary);font-size:1.2rem;}
+.feature-body p{color:var(--muted);font-size:.95rem;}
+.meta-row{
+  margin-top:auto;display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;
+  padding-top:.9rem;border-top:1px dashed var(--line);
+}
+.meta-date{font-size:.82rem;color:var(--muted);}
+.icon-btn{
+  background:#eef5f9;border:1px solid var(--line);color:var(--primary);
+  border-radius:999px;padding:.32rem .8rem;font-size:.84rem;font-weight:700;
+  cursor:pointer;font-family:inherit;transition:background .18s,color .18s,border-color .18s;
+}
+.icon-btn:hover{background:#dcebf3;}
+.icon-btn.liked{background:#e0812b;border-color:#e0812b;color:#fff;}
+.icon-btn.saved{background:#14607f;border-color:#14607f;color:#fff;}
+.icon-btn[aria-expanded="true"]{background:#e0812b;border-color:#e0812b;color:#fff;}
+
+/* Filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem;
+}
+.search-box{
+  flex:1 1 240px;display:flex;gap:.5rem;
+}
+.search-box input{
+  flex:1;min-width:0;padding:.65rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.search-box input::placeholder{color:#8a9aa6;}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;margin:0;padding:0;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--primary);
+  border-radius:999px;padding:.4rem .95rem;font-size:.86rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.chip:hover{background:#eaf2f7;}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.filter-note{font-size:.86rem;color:var(--muted);margin:.4rem 0 0;}
+.no-result{
+  display:none;text-align:center;color:var(--muted);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;
+}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--primary);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#f2f8fb;}
+.faq-q .arrow{transition:transform .22s;flex:0 0 auto;color:var(--accent);}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(45deg);}
+.faq-a{
+  display:none;padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.95rem;
+}
+.faq-a.open{display:block;}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.2rem 1.2rem;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:var(--primary);color:#fff;font-weight:800;font-size:.95rem;
+}
+.step h3{margin-top:.4rem;color:var(--primary);font-size:1.05rem;}
+.step p{margin:0;color:var(--muted);font-size:.93rem;}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.4rem;display:grid;gap:1.1rem;}
+.timeline::before{
+  content:"";position:absolute;left:.35rem;top:.3rem;bottom:.3rem;width:2px;
+  background:linear-gradient(var(--accent),var(--primary-2));
+}
+.tl-item{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.32rem;top:1.15rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--accent);
+}
+.tl-item h3{font-size:1rem;color:var(--primary);margin-bottom:.25rem;}
+.tl-item .tl-time{font-size:.8rem;font-weight:700;color:var(--accent);}
+.tl-item p{margin:.3rem 0 0;color:var(--muted);font-size:.93rem;}
+
+/* Quote / callout */
+.callout{
+  background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#e8f3f9;
+  border-radius:var(--radius);padding:clamp(1.4rem,4vw,2.4rem);box-shadow:var(--shadow-lg);
+}
+.callout h2{color:#fff;font-size:clamp(1.3rem,3vw,1.7rem);}
+.callout p{color:#cfe3ee;max-width:66ch;}
+.callout .btn-primary{margin-top:.8rem;}
+
+/* Comments */
+.comment{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;}
+.comment + .comment{margin-top:.8rem;}
+.comment header{display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem;}
+.avatar{
+  width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--primary-2),var(--accent));color:#fff;font-weight:800;font-size:.85rem;flex:0 0 auto;
+}
+.comment .who{font-weight:700;color:var(--primary);font-size:.93rem;}
+.comment .when{font-size:.78rem;color:var(--muted);}
+.comment p{margin:0;color:var(--muted);font-size:.93rem;}
+.comment-more{
+  display:none;margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);
+  color:var(--muted);font-size:.92rem;
+}
+.comment-more.open{display:block;}
+
+/* Footer */
+.site-footer{background:#0b2536;color:#9fbccd;padding:clamp(2rem,5vw,3rem) 0 1.2rem;font-size:.92rem;}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;}
+.site-footer a{color:#9fbccd;text-decoration:none;}
+.site-footer a:hover{color:var(--accent-2);text-decoration:none;}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#7ea0b4;
+}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--primary);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  box-shadow:var(--shadow-lg);font-size:.9rem;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:12px;
+  background:var(--primary);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--primary-2);}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(8,28,40,.55);display:none;
+  place-items:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.open{display:grid;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.5rem;box-shadow:var(--shadow-lg);position:relative;
+}
+.modal h3{color:var(--primary);font-size:1.15rem;}
+.modal p{color:var(--muted);font-size:.94rem;}
+.modal textarea{
+  width:100%;min-height:110px;border:1px solid var(--line);border-radius:10px;
+  padding:.7rem;font-family:inherit;font-size:.94rem;resize:vertical;color:var(--ink);
+}
+.modal-close{
+  position:absolute;top:.6rem;right:.7rem;background:#eef5f9;border:0;width:34px;height:34px;
+  border-radius:50%;cursor:pointer;font-size:1rem;color:var(--primary);
+}
+.modal-close:hover{background:#dcebf3;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;}
+
+/* highlight */
+mark{background:#fdf1e3;color:inherit;border-radius:4px;padding:0 2px;}
+
+/* Responses */
+@media (max-width:1024px){
+  .feature{grid-template-columns:1fr;}
+  .feature-media img{min-height:190px;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{position:absolute;top:100%;right:0;left:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.6rem 4vw 1rem;margin-left:0;display:none;}
+  .nav.open{display:block;}
+  .nav-list{flex-direction:column;align-items:stretch;gap:.15rem;}
+  .nav-list a{padding:.7rem .8rem;}
+  .header-inner{position:relative;}
+  .hero{padding:2.6rem 0 3rem;}
+  .timeline{padding-left:1.2rem;}
+}
+@media (max-width:480px){
+  .hero-badges li{font-size:.8rem;}
+  .meta-row{gap:.5rem;}
+  .btn{padding:.7rem 1.1rem;font-size:.92rem;width:100%;justify-content:center;}
+  .hero-actions{flex-direction:column;}
+  .search-box{flex-direction:column;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"他撞击的速度越来越快",
+  "url":"https://example.com/",
+  "description":"他撞击的速度越来越快：解析撞击节奏、冲击力升级与速度递增现象的观察记录与数据方法。",
+  "inLanguage":"zh-CN",
+  "about":["撞击速度","撞击节奏","冲击力","高速撞击"],
+  "publisher":{"@type":"Organization","name":"他撞击的速度越来越快","description":"聚焦撞击速度与节奏现象的观察与解析内容平台"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="他撞击的速度越来越快 首页">
+      <span class="logo-mark" aria-hidden="true">撞</span>
+      他撞击的速度越来越快
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#overview">现象总览</a></li>
+        <li><a href="#insights">深度解析</a></li>
+        <li><a href="#rhythm">节奏图谱</a></li>
+        <li><a href="#method">观察方法</a></li>
+        <li><a href="#timeline">最新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#methods-cta">投稿入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <span class="eyebrow">撞击速度观察站</span>
+      <h1 id="heroTitle">他撞击的速度越来越快，<em>是节奏在收紧，也是冲击力在累积</em></h1>
+      <p>当反复出现的高频接触越来越密集，最直观的变化并不是单次动作，而是间隔时间被不断压缩。每一次接触之间的停顿缩短，冲击的能量传递就变得更快、更集中。关注撞击速度的走线，本质上是在观察节奏如何从松散走向紧绷。</p>
+      <ul class="hero-badges">
+        <li>撞击速度曲线</li>
+        <li>冲击力峰值</li>
+        <li>节奏间隔</li>
+        <li>现场记录</li>
+      </ul>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#insights">查看深度解析</a>
+        <a class="btn btn-ghost" href="#method">了解观察方法</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>撞击间隔缩短至0.42秒</span>
+      <span>冲击力峰值提升约38%</span>
+      <span>节奏曲线进入加速段</span>
+      <span>连续接触次数刷新记录</span>
+      <span>撞击间隔缩短至0.42秒</span>
+      <span>冲击力峰值提升约38%</span>
+      <span>节奏曲线进入加速段</span>
+      <span>连续接触次数刷新记录</span>
+    </div>
+  </div>
+
+  <section class="section" id="overview">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">现象总览</span>
+        <h2>他撞击的速度越来越快：四个最直观的信号</h2>
+        <p>把“他撞击的速度越来越快”拆开看，它并不是单一指标的上行，而是一组彼此关联的变化：动作频率、间隔时间、冲击强度以及能量的累计方式。下面四个信号同时出现，往往意味着节奏已经进入加速段。</p>
+      </div>
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><b>0.42s</b><span>平均撞击间隔</span></div>
+        <div class="stat" role="listitem"><b>38%</b><span>冲击力峰值提升</span></div>
+        <div class="stat" role="listitem"><b>1.8×</b><span>单位时间接触次数</span></div>
+        <div class="stat" role="listitem"><b>7段</b><span>节奏加速区间</span></div>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.4rem">
+        <article class="card">
+          <span class="tag">频率</span>
+          <h3>接触次数在单位时间内上升</h3>
+          <p>同样的观察窗口内，撞击次数从最初的稀疏变得密实。频率上升是“他撞击的速度越来越快”最容易被感知的一层，也最容易在记录中被量化。</p>
+        </article>
+        <article class="card">
+          <span class="tag">间隔</span>
+          <h3>停顿被压缩，节奏失去余量</h3>
+          <p>两次撞击之间的间隔越短，缓冲时间就越少。间隔从1.1秒压到0.42秒后，整个节奏链条的容错空间明显变窄，任何一次偏移都会被放大。</p>
+        </article>
+        <article class="card">
+          <span class="tag">能量</span>
+          <h3>速度抬高，冲击力随之叠加</h3>
+          <p>撞击速度越快，能量在接触瞬间传递得越集中。冲击力峰值并非线性增长，而是在频率加快后出现成段抬升，形成典型的加速曲线。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="insights" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">深度解析</span>
+        <h2>为什么撞击速度会呈现递增趋势</h2>
+        <p>加速并不是突然发生的。它通常由三个条件叠加：既有节奏被缩短、驱动意愿被强化、反馈通道变得即时。当三者同时具备，速度曲线就会从平缓段转入陡升段。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="siteSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索解析内容</label>
+          <input type="search" id="siteSearch" placeholder="搜索：节奏 / 冲击力 / 间隔 / 曲线" autocomplete="off">
+        </div>
+        <ul class="chips" id="tagChips" role="list" aria-label="标签筛选">
+          <li><button class="chip active" data-tag="all" type="button">全部</button></li>
+          <li><button class="chip" data-tag="节奏" type="button">节奏</button></li>
+          <li><button class="chip" data-tag="冲击" type="button">冲击</button></li>
+          <li><button class="chip" data-tag="记录" type="button">记录</button></li>
+        </ul>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示 6 条解析内容</p>
+
+      <div class="grid grid-2" id="articleList" style="margin-top:1rem">
+
+        <article class="feature" data-tags="节奏 冲击" data-title="加速段的形成条件 节奏 冲击 间隔">
+          <div class="feature-media">
+            <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=800&q=70" alt="撞击节奏加快时冲击波在空间中扩散的示意画面" loading="lazy">
+          </div>
+          <div class="feature-body">
+            <span class="tag">节奏</span>
+            <h3>加速段的形成条件</h3>
+            <p>当他撞击的速度越来越快，最先变化的是节拍基准。原先每一次撞击后都留有回弹与观察的空隙，加速段开始后，回弹时间被压缩，下一次动作几乎紧接着前一次发生。这种“来不及回弹就再次接触”的状态，是加速曲线抬升的直接原因。</p>
+            <div class="meta-row">
+              <span class="meta-date">2026-12-03</span>
+              <button class="icon-btn like-btn" type="button" data-count="128">♡ 128</button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#insights">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature" data-tags="冲击 记录" data-title="冲击力峰值与速度的非线性关系 冲击 记录">
+          <div class="feature-media">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=70" alt="高速撞击瞬间形成的冲击扩散波纹特写" loading="lazy">
+          </div>
+          <div class="feature-body">
+            <span class="tag">冲击</span>
+            <h3>冲击力峰值与速度的非线性关系</h3>
+            <p>速度提升带来的冲击变化并不均匀。当撞击速度处于中段时，峰值增长缓慢；一旦间隔被压到临界值以下，冲击力会在一两个周期内跳升。记录上会看到一条陡峭的折线，而不是平滑的斜线，这正是“越来越快”最需要被标注的部分。</p>
+            <div class="meta-row">
+              <span class="meta-date">2026-12-01</span>
+              <button class="icon-btn like-btn" type="button" data-count="96">♡ 96</button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#insights">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature" data-tags="记录 节奏" data-title="现场记录员如何标注加速节点 记录 节奏">
+          <div class="feature-media">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="记录员在表格上标注撞击速度与间隔数据" loading="lazy">
+          </div>
+          <div class="feature-body">
+            <span class="tag">记录</span>
+            <h3>现场记录员如何标注加速节点</h3>
+            <p>有效记录的关键在于时间戳的精度。观察员会在每一次撞击发生时同步打点，再用差值还原间隔序列。当连续三个间隔依次缩短，就可以标记为加速节点。这个判定方法与事后复盘结合，能清楚呈现撞击速度递增的完整路径。</p>
+            <div class="meta-row">
+              <span class="meta-date">2026-11-29</span>
+              <button class="icon-btn like-btn" type="button" data-count="74">♡ 74</button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#insights">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature" data-tags="节奏 冲击 记录" data-title="当间隔低于临界值会发生什么 节奏 冲击 记录">
+          <div class="feature-media">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="观察者在现场专注记录连续撞击的节奏变化" loading="lazy">
+          </div>
+          <div class="feature-body">
+            <span class="tag">临界</span>
+            <h3>当间隔低于临界值会发生什么</h3>
+            <p>临界值的意义在于缓冲区消失。一旦撞击间隔短于系统回弹所需时间，能量无法完全释放就被叠加到下一次，于是冲击峰值连续抬升。此时他撞击的速度越来越快不再只是体感描述，而是可以由连续峰值直接验证的事实。</p>
+            <div class="meta-row">
+              <span class="meta-date">2026-11-26</span>
+              <button class="icon-btn like-btn" type="button" data-count="112">♡ 112</button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#insights">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature" data-tags="冲击 记录" data-title="如何区分真实加速与测量偏差 冲击 记录">
+          <div class="feature-media">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="屏幕上的速度曲线图显示撞击间隔逐步缩短" loading="lazy">
+          </div>
+          <div class="feature-body">
+            <span class="tag">校准</span>
+            <h3>如何区分真实加速与测量偏差</h3>
+            <p>记录中常见的干扰是采样窗口不一致。判断是否真正加速，需要同时满足间隔缩短、峰值上升、连续周期可复现这三个条件。若三条曲线同步转向，基本可以排除偶然抖动，确认撞击速度的递增属于稳定趋势。</p>
+            <div class="meta-row">
+              <span class="meta-date">2026-11-23</span>
+              <button class="icon-btn like-btn" type="button" data-count="65">♡ 65</button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#insights">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature" data-tags="节奏" data-title="节奏收紧后观察重点的迁移 节奏">
+          <div class="feature-media">
+            <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=800&q=70" alt="屏幕上的节奏曲线在多段加速区间右移" loading="lazy">
+          </div>
+          <div class="feature-body">
+            <span class="tag">方法</span>
+            <h3>节奏收紧后观察重点的迁移</h3>
+            <p>进入加速段后，观察重点会从“单次撞击有多强”转向“连续撞击能否维持”。频率变得更密，对记录者的响应速度要求更高，也更考验判定标准的一致性。保持判定口径统一，才能让前后数据具备可比性。</p>
+            <div class="meta-row">
+              <span class="meta-date">2026-11-20</span>
+              <button class="icon-btn like-btn" type="button" data-count="58">♡ 58</button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#insights">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="no-result" id="noResult">未找到匹配的内容，请尝试其它关键词，例如“节奏”或“冲击”。</div>
+    </div>
+  </section>
+
+  <section class="section" id="rhythm">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">节奏图谱</span>
+        <h2>撞击间隔、速度与冲击力的三段式走线</h2>
+        <p>把完整的观察周期拆成三段，可以更清楚地看到速度是如何一步步被推高的。不同阶段的个体差异明显，但整体走向一致：间隔收紧，速度抬升，冲击力随着节奏被放大。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>起始段：间隔充裕</h3>
+          <p>撞击之间留有完整的回弹时间，节奏松散，冲击力保持在基线附近。这个阶段的曲线相对平缓，适合建立测量基准并校准记录口径。</p>
+        </article>
+        <article class="step">
+          <h3>过渡段：间隔开始压缩</h3>
+          <p>间隔由1秒以上逐步降到0.6秒左右，间隔序列出现连续缩短的趋势。此时他撞击的速度越来越快已经可以被数据识别，但尚未进入最陡的一段。</p>
+        </article>
+        <article class="step">
+          <h3>加速段：峰值连续抬升</h3>
+          <p>间隔逼近临界值，冲击峰值出现成段跳升。节奏链条几乎不留空隙，速度曲线进入最陡的区间，也是全部观察重点最集中的部分。</p>
+        </article>
+      </div>
+
+      <div class="callout" style="margin-top:1.6rem">
+        <h2>一句话概括这段走线</h2>
+        <p>他撞击的速度越来越快，本质上是间隔被不断压缩后的连锁反应：缓冲消失，冲击叠加，节奏从松散走向紧绷，最终在曲线上留下清晰的陡升段。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="method" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观察方法</span>
+        <h2>如何记录“他撞击的速度越来越快”</h2>
+        <p>方法的核心是让变化可复现。以下四步是常用的观察与记录流程，适用于长时间跟踪、多轮对比以及事后复盘的场景。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <span class="tl-time">第一步 · 建立基准</span>
+          <h3>固定观察窗口与判定标准</h3>
+          <p>选定统一的观察窗口长度，明确什么算作一次有效撞击，并统一间隔的起止计时方式。基准越稳定，后续对加速段的判定就越可靠。</p>
+        </article>
+        <article class="tl-item">
+          <span class="tl-time">第二步 · 同步打点</span>
+          <h3>逐次记录时间戳</h3>
+          <p>在每一次撞击发生时同步打点，保留原始时间序列。不要用平均数替代原始记录，因为间隔的细微变化往往藏在逐次数据的抖动里。</p>
+        </article>
+        <article class="tl-item">
+          <span class="tl-time">第三步 · 还原曲线</span>
+          <h3>计算间隔与峰值序列</h3>
+          <p>用相邻时间戳的差值还原间隔序列，再结合冲击峰值绘制曲线。两条曲线同步转向，是对撞击速度递增最直接的证明。</p>
+        </article>
+        <article class="tl-item">
+          <span class="tl-time">第四步 · 复核趋势</span>
+          <h3>多轮观察交叉验证</h3>
+          <p>在不同轮次中复现同一趋势，排除偶然因素。若多轮都出现间隔缩短与峰值抬升，即可确认加速段是稳定存在的现象。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="timeline">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">最新动态</span>
+        <h2>近期观察记录与节奏进展</h2>
+        <p>以下动态来自近期的观察记录整理，重点呈现撞击速度从平稳走向加速的时间节点与关键变化。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">11月20日</span>
+          <h3>间隔序列首次出现连续缩短</h3>
+          <p>三轮记录中，间隔序列都出现至少三次连续缩短，首次确认进入过渡段的信号。记录者同步标注了对应的冲击峰值变化。</p>
+        </article>
+        <article class="card">
+          <span class="tag">11月26日</span>
+          <h3>冲击峰值单周期跳升</h3>
+          <p>间隔压到0.6秒附近后，冲击峰值在一个周期内明显跳升，与速度曲线的抬升位置高度吻合，加速段得到数据支撑。</p>
+        </article>
+        <article class="card">
+          <span class="tag">12月1日</span>
+          <h3>节奏加速区间扩展至七段</h3>
+          <p>完整观察周期内识别出七段加速区间，平均撞击间隔降至0.42秒，单位时间接触次数达到1.8倍，趋势保持稳定。</p>
+        </article>
+        <article class="card">
+          <span class="tag">12月3日</span>
+          <h3>多轮复核确认趋势稳定</h3>
+          <p>通过多轮交叉验证，间隔缩短、峰值上升、连续周期可复现三条判据全部满足，确认撞击速度的递增属于稳定趋势。</p>
+        </article>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>关于观察口径的补充说明</h3>
+          <p>不同记录者的响应速度存在差异，间隔计时结果会有小幅偏差。建议在记录前进行统一校准，并保留原始时间序列以便复核。口径一致是让“他撞击的速度越来越快”这一判断具备说服力的前提。</p>
+        </article>
+        <article class="card">
+          <h3>关于冲击力解读的补充说明</h3>
+          <p>冲击力峰值受撞击速度与接触持续时间共同影响。速度提升往往伴随接触时间缩短，因此峰值的抬升比体感更明显。解读时应同时参考间隔序列与峰值序列，避免单一指标带来的偏差。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于撞击速度递增的常见疑问</h2>
+        <p>这些问题大多来自观察记录过程中的实际困惑，下面按关注度从高到低依次说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq1">
+            <span>“他撞击的速度越来越快”只看间隔够不够？</span><span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" id="faq1">不够。间隔缩短只是第一层证据，还需要观察冲击峰值是否同步抬升，以及连续周期是否可复现。三者同时成立，才能把间隔变化判定为稳定的加速趋势，而不是一次性的波动。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq2">
+            <span>为什么加速段的冲击峰值会跳升？</span><span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" id="faq2">因为缓冲时间被压缩。间隔越短，前一次的残余能量越难完全释放，就会叠加到下一次撞击中。接触时间同时缩短，能量传递更集中，于是峰值在曲线上呈现明显的跳升。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq3">
+            <span>普通观察需要多长的记录周期？</span><span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" id="faq3">通常建议覆盖完整的三个区间：起始段、过渡段与加速段。周期太短只能看到局部变化，难以区分趋势与随机抖动。完整周期记录后再做复核，结论会更稳。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq4">
+            <span>记录中常见的偏差来自哪里？</span><span class="arrow" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" id="faq4">最常见的是响应延迟与口径不统一。记录者的反应时间会造成间隔计时偏大，不同轮次对有效撞击的判定不一致则会让曲线出现无法对比的断裂。统一校准与统一判定标准可以明显降低这类偏差。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="comments">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">讨论区</span>
+        <h2>观察者交流与记录反馈</h2>
+        <p>来自一线记录者的补充经验，涉及节奏判定、峰值校准以及多轮复核的实际做法。</p>
+      </div>
+
+      <div class="comment">
+        <header>
+          <span class="avatar" aria-hidden="true">林</span>
+          <span class="who">林工</span>
+          <span class="when">2026-12-02</span>
+        </header>
+        <p>我这边记录到的间隔序列也很接近，0.42秒这个数字在加速段中确实稳定出现。关键在于逐次打点，用平均数会让细节全部丢掉。</p>
+        <button class="icon-btn comment-toggle" type="button" aria-expanded="false">展开回复</button>
+        <div class="comment-more">回复：赞同。补充一点，记录前先做十次校准打点，把个人反应延迟摸清楚，后面的间隔数据会比计算后修正更可靠。</div>
+      </div>
+
+      <div class="comment">
+        <header>
+          <span class="avatar" aria-hidden="true">周</span>
+          <span class="who">周观察</span>
+          <span class="when">2026-11-30</span>
+        </header>
+        <p>冲击峰值的跳升在我们那组记录里出现得更早，大概在间隔降到0.55秒左右就开始了。不同场景下临界值好像并不完全一致。</p>
+        <button class="icon-btn comment-toggle" type="button" aria-expanded="false">展开回复</button>
+        <div class="comment-more">回复：临界值确实会随场景变化，回弹条件的差异会直接改变临界点。建议在方法记录里注明场景条件，方便后续横向对比。</div>
+      </div>
+
+      <div class="comment">
+        <header>
+          <span class="avatar" aria-hidden="true">陈</span>
+          <span class="who">陈记录</span>
+          <span class="when">2026-11-27</span>
+        </header>
+        <p>多轮复核那一步非常重要。我们第一次记录时因为口径没统一，曲线出现了断裂，后来统一标准重做才读出完整的加速段。</p>
+        <button class="icon-btn comment-toggle" type="button" aria-expanded="false">展开回复</button>
+        <div class="comment-more">回复：是的，口径统一带来的可比性收益很大。我们现在把判定标准写成固定条目，每轮开始前逐条确认，问题明显减少。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="methods-cta" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="callout" style="display:grid;gap:1rem">
+        <h2>投稿你的观察记录</h2>
+        <p>如果你也记录到他撞击的速度越来越快的完整过程，欢迎把时间序列与关键节点整理后提交。我们会按统一口径复核，并在动态栏目中更新进展。</p>
+        <div>
+          <button class="btn btn-primary" id="openSubmission" type="button">提交记录</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>他撞击的速度越来越快</h3>
+        <p>聚焦撞击速度、节奏间隔与冲击峰值变化的现象观察平台，提供可复现的记录方法与趋势解析。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#overview">现象总览</a></li>
+          <li><a href="#insights">深度解析</a></li>
+          <li><a href="#rhythm">节奏图谱</a></li>
+          <li><a href="#method">观察方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#insights">撞击间隔临界值</a></li>
+          <li><a href="#rhythm">冲击峰值抬升</a></li>
+          <li><a href="#method">时间戳记录法</a></li>
+          <li><a href="#timeline">速度递增趋势复核</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于内容</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#comments">观察者交流</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 他撞击的速度越来越快 · 撞击速度与节奏观察内容</span>
+      <span>内容整理：节奏观察组</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" id="closeModal" type="button" aria-label="关闭">✕</button>
+    <h3 id="submitTitle">提交观察记录</h3>
+    <p>请简述你的观察场景、撞击间隔序列以及确认加速的关键节点，我们会按统一口径进行复核。</p>
+    <label for="submitText" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">观察记录内容</label>
+    <textarea id="submitText" placeholder="例如：观察窗口20次撞击，间隔从1.05秒逐步缩短至0.44秒，冲击峰值在第13次后明显抬升……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-outline" id="cancelModal" type="button">取消</button>
+      <button class="btn btn-primary" id="confirmModal" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('siteSearch');
+  var chips = document.querySelectorAll('#tagChips .chip');
+  var articles = document.querySelectorAll('#articleList .feature');
+  var note = document.getElementById('filterNote');
+  var noResult = document.getElementById('noResult');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(el){
+      var tags = el.getAttribute('data-tags') || '';
+      var title = (el.getAttribute('data-title') || '') + ' ' + el.textContent;
+      var matchTag = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var matchText = (!q) || title.toLowerCase().indexOf(q) > -1;
+      var show = matchTag && matchText;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    note.textContent = '当前显示 ' + visible + ' 条解析内容';
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      chips.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      if(liked){
+        count++;
+        btn.textContent = '♥ ' + count;
+      } else {
+        count--;
+        btn.textContent = '♡ ' + count;
+      }
+      btn.setAttribute('data-count', count);
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = location.origin + location.pathname + btn.getAttribute('data-link');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){ showToast('复制失败，请手动复制地址'); });
+      } else {
+        showToast('链接已准备好：' + link);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var answer = document.getElementById(btn.getAttribute('aria-controls'));
+      if(expanded){
+        btn.setAttribute('aria-expanded','false');
+        answer.classList.remove('open');
+      } else {
+        btn.setAttribute('aria-expanded','true');
+        answer.classList.add('open');
+      }
+    });
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.comment-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var more = btn.nextElementSibling;
+      if(expanded){
+        btn.setAttribute('aria-expanded','false');
+        btn.textContent = '展开回复';
+        more.classList.remove('open');
+      } else {
+        btn.setAttribute('aria-expanded','true');
+        btn.textContent = '收起回复';
+        more.classList.add('open');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  function openModal(){
+    modal.classList.add('open');
+    document.getElementById('submitText').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+  }
+  document.getElementById('openSubmission').addEventListener('click', openModal);
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  document.getElementById('cancelModal').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')){ closeModal(); }
+  });
+  document.getElementById('confirmModal').addEventListener('click', function(){
+    var val = document.getElementById('submitText').value.trim();
+    if(val.length < 8){
+      showToast('请至少填写8个字的观察内容');
+      return;
+    }
+    document.getElementById('submitText').value = '';
+    closeModal();
+    showToast('记录已提交，感谢你的观察分享');
+  });
+
+  /* 导航当前项高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.nav-list a[href^="#"]');
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.getAttribute('id');
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href') === '#' + id){
+              a.style.background = '#e8f1f6';
+              a.style.color = '#14607f';
+            } else if(!a.classList.contains('nav-cta')){
+              a.style.background = '';
+              a.style.color = '';
+            }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
